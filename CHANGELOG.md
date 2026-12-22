@@ -1,5 +1,9 @@
 # 변경 이력
 
+## 2026-12-22 — 다크 보라 글자색
+
+- 다크 `Accent/Foreground/Purple`을 Figma와 같은 Purple 300(`#B28BFF`)으로 맞췄습니다.
+
 ## 2026-11-20 — Android 토큰 생성
 
 - `scripts/build-android.ts`가 `generated/android/tokens/`에 `FestiCoreSemanticColor.kt` · `FestiCoreLayout.kt` · `FestiCoreTypography.kt`를 만듭니다(패키지 `io.festicore.ui.designkit.tokens`).
