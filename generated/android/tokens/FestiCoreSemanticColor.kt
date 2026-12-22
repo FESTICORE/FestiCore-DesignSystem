@@ -38,7 +38,7 @@ class FestiCoreSemanticColor private constructor(
         val accentForegroundLime = FestiCoreSemanticColor(light = Color(0xFF4E7300), dark = Color(0xFFC6FF34))
         val accentForegroundOrange = FestiCoreSemanticColor(light = Color(0xFFA65000), dark = Color(0xFFFF9A2E))
         val accentForegroundPink = FestiCoreSemanticColor(light = Color(0xFFB8237F), dark = Color(0xFFFF6FC8))
-        val accentForegroundPurple = FestiCoreSemanticColor(light = Color(0xFF5B21C4), dark = Color(0xFF7F3AEF))
+        val accentForegroundPurple = FestiCoreSemanticColor(light = Color(0xFF5B21C4), dark = Color(0xFFB28BFF))
         val accentForegroundRed = FestiCoreSemanticColor(light = Color(0xFFC21F12), dark = Color(0xFFFF4D3D))
         val accentForegroundYellow = FestiCoreSemanticColor(light = Color(0xFF7A6000), dark = Color(0xFFFFD93D))
         val accentPointBlue = FestiCoreSemanticColor(light = Color(0xFF3D7BFF), dark = Color(0xFF3D7BFF))
