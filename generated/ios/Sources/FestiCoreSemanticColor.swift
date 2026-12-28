@@ -46,7 +46,7 @@ public extension FestiCoreSemanticColor {
   static let accentForegroundLime = FestiCoreSemanticColor(lightHex: 0x4E7300, lightAlpha: 0xFF, darkHex: 0xC6FF34, darkAlpha: 0xFF)
   static let accentForegroundOrange = FestiCoreSemanticColor(lightHex: 0xA65000, lightAlpha: 0xFF, darkHex: 0xFF9A2E, darkAlpha: 0xFF)
   static let accentForegroundPink = FestiCoreSemanticColor(lightHex: 0xB8237F, lightAlpha: 0xFF, darkHex: 0xFF6FC8, darkAlpha: 0xFF)
-  static let accentForegroundPurple = FestiCoreSemanticColor(lightHex: 0x5B21C4, lightAlpha: 0xFF, darkHex: 0x7F3AEF, darkAlpha: 0xFF)
+  static let accentForegroundPurple = FestiCoreSemanticColor(lightHex: 0x5B21C4, lightAlpha: 0xFF, darkHex: 0xB28BFF, darkAlpha: 0xFF)
   static let accentForegroundRed = FestiCoreSemanticColor(lightHex: 0xC21F12, lightAlpha: 0xFF, darkHex: 0xFF4D3D, darkAlpha: 0xFF)
   static let accentForegroundYellow = FestiCoreSemanticColor(lightHex: 0x7A6000, lightAlpha: 0xFF, darkHex: 0xFFD93D, darkAlpha: 0xFF)
   static let accentPointBlue = FestiCoreSemanticColor(lightHex: 0x3D7BFF, lightAlpha: 0xFF, darkHex: 0x3D7BFF, darkAlpha: 0xFF)

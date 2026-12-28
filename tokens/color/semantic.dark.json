@@ -214,7 +214,7 @@
         },
         "purple": {
           "$type": "color",
-          "$value": "{color.atomic.purple.500}"
+          "$value": "{color.atomic.purple.300}"
         },
         "red": {
           "$type": "color",
